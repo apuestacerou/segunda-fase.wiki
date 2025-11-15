@@ -10,32 +10,36 @@ Importa la colección postman_collection.json en Postman o Insomnia para probar 
 # Ejemplos de Uso
 Crear un cliente:
 
-POST /api/clients
+1. **Crear un cliente:**
+   ```json
+   POST /api/clients
+   {
+     "nombre": "Juan Pérez",
+     "email": "juan.perez@email.com",
+     "telefono": "+57 300 123 4567"
+   }
+   ```
 
-{
-  "nombre": "Juan Pérez",
-  "email": "juan.perez@email.com",
-  "telefono": "+57 300 123 4567"
-}
+2. **Crear un producto:**
+   ```json
+   POST /api/products
+   {
+     "nombre": "Laptop Dell",
+     "precio": 2500000,
+     "stock": 10
+   }
+   ```
 
-Crear un producto:
-
-POST /api/products
-{
-  "nombre": "Laptop Dell",
-  "precio": 2500000,
-  "stock": 10
-}
-
-Crear una venta:
-
-POST /api/sales
-{
-  "cliente_id": 1,
-  "productos": [
-    {
-      "producto_id": 1,
-      "cantidad": 2
-    }
-  ]
-}
+3. **Crear una venta:**
+   ```json
+   POST /api/sales
+   {
+     "cliente_id": 1,
+     "productos": [
+       {
+         "producto_id": 1,
+         "cantidad": 2
+       }
+     ]
+   }
+   ```
