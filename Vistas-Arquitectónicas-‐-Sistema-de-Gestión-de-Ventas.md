@@ -1,3 +1,5 @@
+# Vistas Arquitectónicas - Sistema de Gestión de Ventas
+
 ## Vista de Contexto
 
 ```mermaid
@@ -75,7 +77,6 @@ erDiagram
         int producto_id FK
         int cantidad
         decimal precio_unitario
-        PK(venta_id, producto_id)
     }
 ```
 
